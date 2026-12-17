@@ -333,7 +333,6 @@ h1{
 .phone{
     position:relative;
     width:min(326px,100%);
-    aspect-ratio:0.49;
     padding:4px;
     border-radius:36px;
     background:#111016;
@@ -358,7 +357,9 @@ h1{
 
 .phone-screen{
     position:relative;
-    height:100%;
+    box-sizing:content-box;
+    aspect-ratio:1179 / 2419;
+    padding-top:36px;
     overflow:hidden;
     border-radius:32px;
     background:#F9F4FF;
@@ -398,7 +399,7 @@ h1{
     position:absolute;
     top:36px;
     height:calc(100% - 36px);
-    object-fit:contain;
+    object-fit:cover;
     object-position:center top;
 }
 
@@ -1050,11 +1051,11 @@ h1{
                 <div class="phone">
                     <div class="phone-screen">
                         <div class="slide image-slide updated-app-slide is-active" data-slide-panel="0">
-                            <img src="noia-visual-goals-static.jpg" alt="Noia goals screen with focus cards and upcoming reminders" width="1179" height="2408" decoding="async" fetchpriority="high">
+                            <img src="noia-goals-20261217.jpg" alt="Noia goals screen with focus cards and upcoming reminders" width="1179" height="2408" decoding="async" fetchpriority="high">
                         </div>
 
                         <div class="slide image-slide updated-app-slide" data-slide-panel="1">
-                            <img src="noia-vision-notes-preview.jpg" alt="Noia goal progress, visual board and notes for Daily walking" width="1179" height="2403" loading="lazy" decoding="async">
+                            <img src="noia-progress-20261217.jpg" alt="Noia goal progress, visual board and notes for Daily walking" width="1179" height="2403" loading="lazy" decoding="async">
                         </div>
 
                         <div class="slide image-slide" data-slide-panel="2">
@@ -1066,7 +1067,7 @@ h1{
                         </div>
 
                         <div class="slide image-slide updated-app-slide" data-slide-panel="4">
-                            <img src="noia-connect-preview.jpg" alt="Noia focus timer for Daily walking with Calm Meditation music" width="1179" height="2419" loading="lazy" decoding="async">
+                            <img src="noia-focus-20261217.jpg" alt="Noia focus timer for Daily walking with Calm Meditation music" width="1179" height="2419" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
