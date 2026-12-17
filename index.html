@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>Noia – Goals & Vision Boards</title>
+<title>Noia: Visual Goal Tracking</title>
 <meta name="description" content="Noia is a calm goal tracker for visual goals, vision boards, reminders, and gentle progress.">
 
 <!-- Google tag (gtag.js) -->
@@ -389,6 +389,23 @@ h1{
     object-fit:cover;
 }
 
+/* These screenshots start at the app content, below the iOS status area. */
+.slide.updated-app-slide{
+    background:var(--preview-background);
+}
+
+.slide.updated-app-slide img{
+    position:absolute;
+    top:36px;
+    height:calc(100% - 36px);
+    object-fit:contain;
+    object-position:center top;
+}
+
+.updated-app-slide[data-slide-panel="0"]{--preview-background:#EFEBF7;}
+.updated-app-slide[data-slide-panel="1"]{--preview-background:#F8F7F9;}
+.updated-app-slide[data-slide-panel="4"]{--preview-background:#DFDBE8;}
+
 .board-screen,
 .mock-screen{
     height:100%;
@@ -656,7 +673,7 @@ h1{
 }
 
 .why-noia,
-.instagram,
+.download-section,
 .footer{
     width:min(100%,1120px);
     margin:0 auto;
@@ -755,19 +772,19 @@ h1{
     font-weight:600;
 }
 
-.instagram{
+.download-section{
     padding-top:4px;
     padding-bottom:42px;
     text-align:center;
 }
 
-.instagram-panel{
+.download-panel{
     max-width:760px;
     margin:0 auto;
     padding:0;
 }
 
-.instagram-follow{
+.download-bottom{
     display:inline-flex;
     align-items:center;
     justify-content:center;
@@ -775,7 +792,7 @@ h1{
     min-height:44px;
     padding:0 18px;
     border-radius:999px;
-    background:#9883D2;
+    background:#7961B0;
     color:#fff;
     text-decoration:none;
     font-size:14px;
@@ -783,7 +800,7 @@ h1{
     box-shadow:0 10px 24px rgba(152,131,210,0.22);
 }
 
-.instagram-icon{
+.download-bottom-icon{
     width:18px;
     height:18px;
     flex:0 0 auto;
@@ -919,7 +936,7 @@ h1{
     .phone-screen{border-radius:31px;}
 
     .why-noia,
-    .instagram,
+    .download-section,
     .footer{
         padding-left:14px;
         padding-right:14px;
@@ -966,7 +983,7 @@ h1{
         <div class="app-ribbon-main">
             <img class="app-ribbon-icon" src="noia-icon.png" alt="Noia icon" width="46" height="46" decoding="async">
             <div class="app-ribbon-copy">
-                <div class="app-ribbon-title">Noia – Goals &amp; Vision Boards</div>
+                <div class="app-ribbon-title">Noia: Visual Goal Tracking</div>
                 <div class="app-ribbon-subtitle">Your goals, always visible</div>
             </div>
         </div>
@@ -1032,12 +1049,12 @@ h1{
             <div class="phone-stage" aria-label="Noia app preview">
                 <div class="phone">
                     <div class="phone-screen">
-                        <div class="slide image-slide is-active" data-slide-panel="0">
-                            <img src="noia-visual-goals-static.jpg" alt="Noia visual goals screen preview" width="1179" height="2556" decoding="async" fetchpriority="high">
+                        <div class="slide image-slide updated-app-slide is-active" data-slide-panel="0">
+                            <img src="noia-visual-goals-static.jpg" alt="Noia goals screen with focus cards and upcoming reminders" width="1179" height="2408" decoding="async" fetchpriority="high">
                         </div>
 
-                        <div class="slide image-slide" data-slide-panel="1">
-                            <img src="noia-vision-notes-preview.jpg" alt="Noia vision boards and notes screen preview" width="1179" height="2556" loading="lazy" decoding="async">
+                        <div class="slide image-slide updated-app-slide" data-slide-panel="1">
+                            <img src="noia-vision-notes-preview.jpg" alt="Noia goal progress, visual board and notes for Daily walking" width="1179" height="2403" loading="lazy" decoding="async">
                         </div>
 
                         <div class="slide image-slide" data-slide-panel="2">
@@ -1048,8 +1065,8 @@ h1{
                             <img src="noia-reminders-preview.png" alt="Noia calm reminders screen preview" width="1242" height="2688" loading="lazy" decoding="async">
                         </div>
 
-                        <div class="slide image-slide" data-slide-panel="4">
-                            <img src="noia-connect-preview.jpg" alt="Noia connect screen preview" width="1179" height="2556" loading="lazy" decoding="async">
+                        <div class="slide image-slide updated-app-slide" data-slide-panel="4">
+                            <img src="noia-connect-preview.jpg" alt="Noia focus timer for Daily walking with Calm Meditation music" width="1179" height="2419" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
@@ -1081,15 +1098,13 @@ h1{
         </div>
     </section>
 
-    <section class="instagram" aria-label="Follow Noia on Instagram">
-        <div class="instagram-panel">
-            <a class="instagram-follow" href="https://www.instagram.com/noiagoals/" data-ga-event="instagram_click" data-button-id="instagram_follow" rel="noopener">
-                <svg class="instagram-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect>
-                    <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
-                    <circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"></circle>
+    <section class="download-section" aria-label="Download Noia">
+        <div class="download-panel">
+            <a class="download-bottom" href="https://apps.apple.com/app/apple-store/id6742675690?pt=127651800&amp;ct=noia_website&amp;mt=8" data-ga-event="external_click" data-button-id="download_bottom" rel="noopener">
+                <svg class="download-bottom-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                 </svg>
-                <span>Follow @noiagoals</span>
+                <span>Download Noia free</span>
             </a>
         </div>
     </section>
