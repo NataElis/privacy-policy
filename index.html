@@ -395,6 +395,18 @@ h1{
     background:var(--preview-background);
 }
 
+/* Continue the image's own top edge behind the Dynamic Island. */
+.slide.updated-app-slide::before{
+    content:"";
+    position:absolute;
+    inset:0 0 auto;
+    height:36px;
+    background-image:var(--preview-image);
+    background-size:100% 100000%;
+    background-position:center top;
+    background-repeat:no-repeat;
+}
+
 .slide.updated-app-slide img{
     position:absolute;
     top:36px;
@@ -403,9 +415,9 @@ h1{
     object-position:center top;
 }
 
-.updated-app-slide[data-slide-panel="0"]{--preview-background:#EFEBF7;}
-.updated-app-slide[data-slide-panel="1"]{--preview-background:#F8F7F9;}
-.updated-app-slide[data-slide-panel="4"]{--preview-background:#DFDBE8;}
+.updated-app-slide[data-slide-panel="0"]{--preview-background:#EFEBF7;--preview-image:url("noia-goals-20261217.jpg");}
+.updated-app-slide[data-slide-panel="1"]{--preview-background:#F8F7F9;--preview-image:url("noia-progress-20261217.jpg");}
+.updated-app-slide[data-slide-panel="4"]{--preview-background:#DFDBE8;--preview-image:url("noia-focus-20261217.jpg");}
 
 .board-screen,
 .mock-screen{
